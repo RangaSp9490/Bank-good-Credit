@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+SQLAlchemy
+PyMySQL
+scipy
+joblib
+# Optional model used when available; the notebook runs without it.
+# xgboost
